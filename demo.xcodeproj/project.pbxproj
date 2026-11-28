@@ -6,30 +6,51 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04373E5B30BAB4BE00D503BB /* TYGroupDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4130BAB4BE00D503BB /* TYGroupDetailViewController.swift */; };
+		04373E5C30BAB4BE00D503BB /* TYViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4230BAB4BE00D503BB /* TYViewController.swift */; };
+		04373E5D30BAB4BE00D503BB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4630BAB4BE00D503BB /* AppDelegate.swift */; };
+		04373E5E30BAB4BE00D503BB /* TYCategoryCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4D30BAB4BE00D503BB /* TYCategoryCell.swift */; };
+		04373E5F30BAB4BE00D503BB /* TYDetailRuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4E30BAB4BE00D503BB /* TYDetailRuleView.swift */; };
+		04373E6030BAB4BE00D503BB /* TYDetailSummaryHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E4F30BAB4BE00D503BB /* TYDetailSummaryHeader.swift */; };
+		04373E6130BAB4BE00D503BB /* TYDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5030BAB4BE00D503BB /* TYDetailViewController.swift */; };
+		04373E6230BAB4BE00D503BB /* TYEmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5130BAB4BE00D503BB /* TYEmptyStateView.swift */; };
+		04373E6330BAB4BE00D503BB /* TYGroupCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5230BAB4BE00D503BB /* TYGroupCell.swift */; };
+		04373E6430BAB4BE00D503BB /* TYGroupSummaryHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5330BAB4BE00D503BB /* TYGroupSummaryHeader.swift */; };
+		04373E6530BAB4BE00D503BB /* TYHomeHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5430BAB4BE00D503BB /* TYHomeHeaderView.swift */; };
+		04373E6630BAB4BE00D503BB /* TYMediaCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5530BAB4BE00D503BB /* TYMediaCell.swift */; };
+		04373E6730BAB4BE00D503BB /* TYMediaModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5630BAB4BE00D503BB /* TYMediaModels.swift */; };
+		04373E6830BAB4BE00D503BB /* TYPhotoLibraryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5730BAB4BE00D503BB /* TYPhotoLibraryScanner.swift */; };
+		04373E6930BAB4BE00D503BB /* TYSceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5830BAB4BE00D503BB /* TYSceneDelegate.swift */; };
+		04373E6A30BAB4BE00D503BB /* TYThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04373E5930BAB4BE00D503BB /* TYThumbnailView.swift */; };
+		04373E6B30BAB4BE00D503BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04373E4730BAB4BE00D503BB /* Assets.xcassets */; };
+		04373E6D30BAB4BE00D503BB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 04373E4A30BAB4BE00D503BB /* LaunchScreen.storyboard */; };
+		04373E6E30BAB4BE00D503BB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 04373E4C30BAB4BE00D503BB /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		04373D7730BA5B9000D503BB /* demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04373E4130BAB4BE00D503BB /* TYGroupDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYGroupDetailViewController.swift; sourceTree = "<group>"; };
+		04373E4230BAB4BE00D503BB /* TYViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYViewController.swift; sourceTree = "<group>"; };
+		04373E4630BAB4BE00D503BB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		04373E4730BAB4BE00D503BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		04373E4830BAB4BE00D503BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		04373E4930BAB4BE00D503BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		04373E4B30BAB4BE00D503BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		04373E4D30BAB4BE00D503BB /* TYCategoryCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYCategoryCell.swift; sourceTree = "<group>"; };
+		04373E4E30BAB4BE00D503BB /* TYDetailRuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYDetailRuleView.swift; sourceTree = "<group>"; };
+		04373E4F30BAB4BE00D503BB /* TYDetailSummaryHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYDetailSummaryHeader.swift; sourceTree = "<group>"; };
+		04373E5030BAB4BE00D503BB /* TYDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYDetailViewController.swift; sourceTree = "<group>"; };
+		04373E5130BAB4BE00D503BB /* TYEmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYEmptyStateView.swift; sourceTree = "<group>"; };
+		04373E5230BAB4BE00D503BB /* TYGroupCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYGroupCell.swift; sourceTree = "<group>"; };
+		04373E5330BAB4BE00D503BB /* TYGroupSummaryHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYGroupSummaryHeader.swift; sourceTree = "<group>"; };
+		04373E5430BAB4BE00D503BB /* TYHomeHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYHomeHeaderView.swift; sourceTree = "<group>"; };
+		04373E5530BAB4BE00D503BB /* TYMediaCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYMediaCell.swift; sourceTree = "<group>"; };
+		04373E5630BAB4BE00D503BB /* TYMediaModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYMediaModels.swift; sourceTree = "<group>"; };
+		04373E5730BAB4BE00D503BB /* TYPhotoLibraryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYPhotoLibraryScanner.swift; sourceTree = "<group>"; };
+		04373E5830BAB4BE00D503BB /* TYSceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYSceneDelegate.swift; sourceTree = "<group>"; };
+		04373E5930BAB4BE00D503BB /* TYThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYThumbnailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		04373D8930BA5B9100D503BB /* Exceptions for "demo" folder in "demo" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 04373D7630BA5B9000D503BB /* demo */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		04373D7930BA5B9000D503BB /* demo */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				04373D8930BA5B9100D503BB /* Exceptions for "demo" folder in "demo" target */,
-			);
-			path = demo;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		04373D7430BA5B9000D503BB /* Frameworks */ = {
@@ -45,7 +66,7 @@
 		04373D6E30BA5B9000D503BB = {
 			isa = PBXGroup;
 			children = (
-				04373D7930BA5B9000D503BB /* demo */,
+				04373E5A30BAB4BE00D503BB /* demo */,
 				04373D7830BA5B9000D503BB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +77,57 @@
 				04373D7730BA5B9000D503BB /* demo.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		04373E4330BAB4BE00D503BB /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				04373E4230BAB4BE00D503BB /* TYViewController.swift */,
+				04373E4130BAB4BE00D503BB /* TYGroupDetailViewController.swift */,
+				04373E5030BAB4BE00D503BB /* TYDetailViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		04373E4430BAB4BE00D503BB /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				04373E5630BAB4BE00D503BB /* TYMediaModels.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		04373E4530BAB4BE00D503BB /* View */ = {
+			isa = PBXGroup;
+			children = (
+				04373E4F30BAB4BE00D503BB /* TYDetailSummaryHeader.swift */,
+				04373E4D30BAB4BE00D503BB /* TYCategoryCell.swift */,
+				04373E4E30BAB4BE00D503BB /* TYDetailRuleView.swift */,
+				04373E5130BAB4BE00D503BB /* TYEmptyStateView.swift */,
+				04373E5230BAB4BE00D503BB /* TYGroupCell.swift */,
+				04373E5330BAB4BE00D503BB /* TYGroupSummaryHeader.swift */,
+				04373E5430BAB4BE00D503BB /* TYHomeHeaderView.swift */,
+				04373E5530BAB4BE00D503BB /* TYMediaCell.swift */,
+				04373E5730BAB4BE00D503BB /* TYPhotoLibraryScanner.swift */,
+				04373E5930BAB4BE00D503BB /* TYThumbnailView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		04373E5A30BAB4BE00D503BB /* demo */ = {
+			isa = PBXGroup;
+			children = (
+				04373E4330BAB4BE00D503BB /* Controller */,
+				04373E4530BAB4BE00D503BB /* View */,
+				04373E4430BAB4BE00D503BB /* Model */,
+				04373E4630BAB4BE00D503BB /* AppDelegate.swift */,
+				04373E5830BAB4BE00D503BB /* TYSceneDelegate.swift */,
+				04373E4730BAB4BE00D503BB /* Assets.xcassets */,
+				04373E4830BAB4BE00D503BB /* Info.plist */,
+				04373E4A30BAB4BE00D503BB /* LaunchScreen.storyboard */,
+				04373E4C30BAB4BE00D503BB /* Main.storyboard */,
+			);
+			path = demo;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +144,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				04373D7930BA5B9000D503BB /* demo */,
 			);
 			name = demo;
 			packageProductDependencies = (
@@ -122,6 +191,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04373E6B30BAB4BE00D503BB /* Assets.xcassets in Resources */,
+				04373E6D30BAB4BE00D503BB /* LaunchScreen.storyboard in Resources */,
+				04373E6E30BAB4BE00D503BB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +204,45 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04373E5B30BAB4BE00D503BB /* TYGroupDetailViewController.swift in Sources */,
+				04373E5C30BAB4BE00D503BB /* TYViewController.swift in Sources */,
+				04373E5D30BAB4BE00D503BB /* AppDelegate.swift in Sources */,
+				04373E5E30BAB4BE00D503BB /* TYCategoryCell.swift in Sources */,
+				04373E5F30BAB4BE00D503BB /* TYDetailRuleView.swift in Sources */,
+				04373E6030BAB4BE00D503BB /* TYDetailSummaryHeader.swift in Sources */,
+				04373E6130BAB4BE00D503BB /* TYDetailViewController.swift in Sources */,
+				04373E6230BAB4BE00D503BB /* TYEmptyStateView.swift in Sources */,
+				04373E6330BAB4BE00D503BB /* TYGroupCell.swift in Sources */,
+				04373E6430BAB4BE00D503BB /* TYGroupSummaryHeader.swift in Sources */,
+				04373E6530BAB4BE00D503BB /* TYHomeHeaderView.swift in Sources */,
+				04373E6630BAB4BE00D503BB /* TYMediaCell.swift in Sources */,
+				04373E6730BAB4BE00D503BB /* TYMediaModels.swift in Sources */,
+				04373E6830BAB4BE00D503BB /* TYPhotoLibraryScanner.swift in Sources */,
+				04373E6930BAB4BE00D503BB /* TYSceneDelegate.swift in Sources */,
+				04373E6A30BAB4BE00D503BB /* TYThumbnailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		04373E4A30BAB4BE00D503BB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				04373E4930BAB4BE00D503BB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		04373E4C30BAB4BE00D503BB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				04373E4B30BAB4BE00D503BB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		04373D8B30BA5B9100D503BB /* Debug */ = {
@@ -145,11 +252,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 379UQ237GJ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = demo/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于读取照片和视频，并展示媒体整理结果。";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -157,7 +265,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.demo;
+				PRODUCT_BUNDLE_IDENTIFIER = test.tianyao.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -176,11 +284,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 379UQ237GJ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = demo/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于读取照片和视频，并展示媒体整理结果。";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -188,7 +297,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.demo;
+				PRODUCT_BUNDLE_IDENTIFIER = test.tianyao.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
