@@ -51,16 +51,15 @@ final class TYDetailViewController: UIViewController {
     private func render() {
         title = model.title
 
-        let header = TYDetailSummaryHeader(model: model)
-        var headerHeight: CGFloat = 112
-        var headerText: [String] = []
-        if let rule = model.ruleText, !rule.isEmpty { headerText.append(rule) }
-        if let status = model.listStatusText, !status.isEmpty { headerText.append(status) }
-        if !headerText.isEmpty {
-            header.addRule(text: headerText.joined(separator: "\n"))
-            let lineCount = headerText.joined(separator: "\n").components(separatedBy: "\n").count
-            headerHeight += max(72, CGFloat(lineCount) * 20 + 30)
-        }
+        let header = TYDetailSummaryHeader(model: model, statusText: model.listStatusText)
+        let availableWidth = max(view.bounds.width - 40, 1)
+        let statusHeight = (model.listStatusText as NSString?)?.boundingRect(
+            with: CGSize(width: availableWidth, height: .greatestFiniteMagnitude),
+            options: [.usesLineFragmentOrigin, .usesFontLeading],
+            attributes: [.font: UIFont.systemFont(ofSize: 12)],
+            context: nil
+        ).height ?? 0
+        let headerHeight: CGFloat = model.listStatusText == nil ? 112 : 84 + ceil(statusHeight) + 22
         header.frame = CGRect(x: 0, y: 0, width: view.bounds.width, height: headerHeight)
         tableView.tableHeaderView = header
 

@@ -1,8 +1,3 @@
-//
-//  SceneDelegate.swift
-//  demo
-//
-
 import UIKit
 
 class TYSceneDelegate: UIResponder, UIWindowSceneDelegate {

@@ -1,10 +1,3 @@
-//
-//  ViewController.swift
-//  demo
-//
-//  UIKit demo home page.
-//
-
 import UIKit
 import Photos
 import PhotosUI
@@ -19,6 +12,7 @@ final class TYViewController: UIViewController {
     private var photoLibraryStatsText = "照片 — · 视频 — · 占用 —"
     private var authorizationStatus: PHAuthorizationStatus = .notDetermined
     private var isRefreshing = false
+    private var scanGeneration = 0
     private var hasStarted = false
     private var isManagingSelection = false
     #if DEBUG
@@ -83,6 +77,8 @@ final class TYViewController: UIViewController {
 
     private func scanPhotoLibrary(resetResults: Bool = false) {
         guard !isRefreshing else { return }
+        scanGeneration += 1
+        let currentGeneration = scanGeneration
         isRefreshing = true
         navigationItem.rightBarButtonItem?.isEnabled = false
         Task { [weak self] in
@@ -113,6 +109,21 @@ final class TYViewController: UIViewController {
                     switch scanResult {
                     case .success(let result):
                         self.dataStore.update(with: result)
+                        TYSimilarPhotoAnalyzer.makeGroups(from: result.photoItems.map(\.photoAsset)) { [weak self] groups in
+                            guard let self, self.scanGeneration == currentGeneration else { return }
+                            self.dataStore.updateSimilarPhotoGroups(groups)
+                            self.updatePages()
+                        }
+                        self.photoLibraryScanner.analyzeDuplicatePhotos { [weak self] groups in
+                            guard let self, self.scanGeneration == currentGeneration else { return }
+                            self.dataStore.updateDuplicatePhotoGroups(groups)
+                            self.updatePages()
+                        }
+                        self.photoLibraryScanner.analyzeSimilarVideos { [weak self] groups in
+                            guard let self, self.scanGeneration == currentGeneration else { return }
+                            self.dataStore.updateSimilarVideoGroups(groups)
+                            self.updatePages()
+                        }
                         let counts = "\(result.photoCount.formatted()) 张照片 · \(result.videoCount.formatted()) 个视频"
                         self.photoLibraryStatsText = "\(result.photoCount.formatted()) 张照片 · \(result.videoCount.formatted()) 个视频 · 估算 \(Self.formatBytes(result.estimatedBytes))"
                         self.photoLibraryStatusText = status == .limited ? "部分授权 · \(counts)" : counts

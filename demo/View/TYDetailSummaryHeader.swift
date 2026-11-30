@@ -6,8 +6,9 @@ final class TYDetailSummaryHeader: UIView {
     private let countLabel = UILabel()
     private let storageLabel = UILabel()
     private let stack = UIStackView()
+    private let statusLabel = UILabel()
 
-    init(model: MediaCategoryModel) {
+    init(model: MediaCategoryModel, statusText: String?) {
         super.init(frame: .zero)
         backgroundColor = .clear
         iconView.image = UIImage(systemName: model.symbolName, withConfiguration: UIImage.SymbolConfiguration(pointSize: 22, weight: .semibold))
@@ -40,16 +41,20 @@ final class TYDetailSummaryHeader: UIView {
         NSLayoutConstraint.activate([
             stack.leadingAnchor.constraint(equalTo: iconView.trailingAnchor, constant: 14), stack.centerYAnchor.constraint(equalTo: iconView.centerYAnchor), stack.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -20)
         ])
-    }
-
-    func addRule(text: String) {
-        let rule = TYDetailRuleView(text: text, color: .systemIndigo)
-        addSubview(rule)
-        rule.translatesAutoresizingMaskIntoConstraints = false
-        NSLayoutConstraint.activate([
-            rule.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 20), rule.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -20),
-            rule.topAnchor.constraint(equalTo: iconView.bottomAnchor, constant: 14), rule.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -10)
-        ])
+        if let statusText, !statusText.isEmpty {
+            statusLabel.text = statusText
+            statusLabel.textColor = .secondaryLabel
+            statusLabel.font = .systemFont(ofSize: 12)
+            statusLabel.numberOfLines = 0
+            addSubview(statusLabel)
+            statusLabel.translatesAutoresizingMaskIntoConstraints = false
+            NSLayoutConstraint.activate([
+                statusLabel.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 20),
+                statusLabel.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -20),
+                statusLabel.topAnchor.constraint(equalTo: iconView.bottomAnchor, constant: 12),
+                statusLabel.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -10)
+            ])
+        }
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }

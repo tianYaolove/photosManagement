@@ -41,6 +41,9 @@ nonisolated struct TYPhotoLibraryScanResult: Sendable {
     var photoItems: [Asset] = []
     var videoItems: [Asset] = []
     var buckets: [MediaCategory: Bucket] = [:]
+    var duplicateGroups: [TYDuplicatePhotoAnalyzer.Group] = []
+    var similarPhotoGroups: [TYSimilarPhotoAnalyzer.Group] = []
+    var similarVideoGroups: [TYSimilarVideoAnalyzer.Group] = []
 }
 
 @MainActor
@@ -85,7 +88,7 @@ final class TYPhotoLibraryScanner {
         options.predicate = NSPredicate(format: "mediaType == %d OR mediaType == %d", mediaTypeImage, mediaTypeVideo)
         options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
         let assets = PHAsset.fetchAssets(with: options)
-        let maxItemsPerCategory = 500
+        let maxItemsPerCategory = 1000
         let dateFormatter = DateFormatter()
         dateFormatter.locale = Locale(identifier: "zh_CN")
         dateFormatter.dateFormat = "yyyy 年 M 月 d 日"
@@ -165,6 +168,32 @@ final class TYPhotoLibraryScanner {
             dateText: asset.creationDate.map { dateFormatter.string(from: $0) } ?? "未知日期",
             estimatedBytes: estimatedBytes
         )
+    }
+
+    func analyzeSimilarVideos(completion: @escaping ([TYSimilarVideoAnalyzer.Group]) -> Void) {
+        workerQueue.async {
+            let options = PHFetchOptions()
+            options.predicate = NSPredicate(format: "mediaType == %d", PHAssetMediaType.video.rawValue)
+            options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
+            let fetchResult = PHAsset.fetchAssets(with: options)
+            var assets: [PHAsset] = []
+            assets.reserveCapacity(min(fetchResult.count, TYSimilarVideoAnalyzer.analysisLimit))
+            for index in 0..<min(fetchResult.count, TYSimilarVideoAnalyzer.analysisLimit) {
+                assets.append(fetchResult.object(at: index))
+            }
+            TYSimilarVideoAnalyzer.makeGroups(from: assets, completion: completion)
+        }
+    }
+
+    func analyzeDuplicatePhotos(completion: @escaping ([TYDuplicatePhotoAnalyzer.Group]) -> Void) {
+        workerQueue.async {
+            let options = PHFetchOptions()
+            options.predicate = NSPredicate(format: "mediaType == %d", PHAssetMediaType.image.rawValue)
+            options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
+            let assets = PHAsset.fetchAssets(with: options)
+            let groups = TYDuplicatePhotoAnalyzer.makeGroups(from: assets)
+            DispatchQueue.main.async { completion(groups) }
+        }
     }
 
     func requestThumbnail(for asset: PHAsset, targetSize: CGSize, completion: @escaping @MainActor (UIImage) -> Void) -> PHImageRequestID {
